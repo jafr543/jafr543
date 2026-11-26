@@ -2,7 +2,7 @@
 
 ### Junior .NET Backend Developer | C# | ASP.NET Core
 
-Baghdad, Iraq | 07881700045 | [jafr543@gmail.com](mailto:jafr543@gmail.com) | [GitHub](https://github.com/jafr543)
+Baghdad, Iraq | [jafr543@gmail.com](mailto:jafr543@gmail.com) | [GitHub](https://github.com/jafr543)
 
 ## Professional Summary
 
